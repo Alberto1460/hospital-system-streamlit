@@ -1,0 +1,17 @@
+# Secrets (Streamlit)
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+hospital_venv/
+
+# OS / Editor
+.DS_Store
+.vscode/
